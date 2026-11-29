@@ -11,6 +11,7 @@ docker run -d \
   --hostname=ubuntu \
   --device=/dev/net/tun \
   --cap-add=NET_ADMIN \
+  --cap-add=NET_RAW \
   --shm-size=512m \
   -p 6901:6901 \
   -p 8888:8118 \
