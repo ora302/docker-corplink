@@ -84,8 +84,7 @@ stdout_logfile=/var/log/fixdns/stdout.log
 EOF
 
 if [ "$(uname -m)" = "aarch64" ] || [ "$(uname -m)" = "arm64" ]; then
-  # No arm64 3.2.16 package URL is published on the CDN yet, keep 3.0.24.
-  wget -q -O corplink.deb https://cdn.isealsuite.com/linux/FeiLian_Linux_arm64_v3.0.24_r5980_d44583.deb
+  wget -q -O corplink.deb https://cdn.isealsuite.com/linux/FeiLian_Linux_arm64_v3.2.16_r7856_8b3d7c.deb
 else
   wget -q -O corplink.deb https://cdn.isealsuite.com/linux/FeiLian_Linux_amd64_v3.2.16_r7856_52b8ca.deb
 fi
